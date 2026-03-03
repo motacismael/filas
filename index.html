@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Diccionario técnico completo de HTML con 102 etiquetas, ejemplos de código y consejos de accesibilidad.">
+  <title>Diccionario HTML — 102 Etiquetas</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="logo" href="#top">
+        <div class="logo-icon">&lt;/&gt;</div>
+        <div class="logo-text">HTML<span>Dict</span></div>
+      </a>
+      <div class="header-stats">
+        <span class="stat-badge">102 Etiquetas</span>
+        <span class="stat-badge">HTML5</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <h1>Diccionario Técnico de HTML</h1>
+    <p>Referencia completa con 102 etiquetas HTML: descripción, ejemplo de uso y consejos prácticos para cada una.</p>
+  </section>
+
+  <!-- MAIN -->
+  <main class="main-content">
+    <div class="cards-grid">
+
+      <!-- 1 -->
+      <article class="card"><div class="card-header"><div class="card-number">01</div><div class="card-tag">&lt;html&gt;</div></div><div class="card-body"><p class="card-description">Elemento raíz de todo documento HTML. Envuelve todo el contenido de la página.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;html lang="es"&gt;...&lt;/html&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Siempre incluye el atributo <code>lang</code> para mejorar la accesibilidad y el SEO.</div></div></article>
+
+      <!-- 2 -->
+      <article class="card"><div class="card-header"><div class="card-number">02</div><div class="card-tag">&lt;head&gt;</div></div><div class="card-body"><p class="card-description">Contiene metadatos del documento como título, estilos y enlaces a recursos externos.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;head&gt;
+  &lt;title&gt;Mi página&lt;/title&gt;
+&lt;/head&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Incluye siempre <code>&lt;meta charset="UTF-8"&gt;</code> como primer hijo.</div></div></article>
+
+      <!-- 3 -->
+      <article class="card"><div class="card-header"><div class="card-number">03</div><div class="card-tag">&lt;body&gt;</div></div><div class="card-body"><p class="card-description">Contiene todo el contenido visible de la página web.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;body&gt;
+  &lt;h1&gt;Hola mundo&lt;/h1&gt;
+&lt;/body&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Solo debe haber un <code>&lt;body&gt;</code> por documento.</div></div></article>
+
+      <!-- 4 -->
+      <article class="card"><div class="card-header"><div class="card-number">04</div><div class="card-tag">&lt;title&gt;</div></div><div class="card-body"><p class="card-description">Define el título del documento que aparece en la pestaña del navegador y en resultados de búsqueda.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;title&gt;Mi Sitio Web&lt;/title&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Mantenlo entre 50-60 caracteres para un buen SEO.</div></div></article>
+
+      <!-- 5 -->
+      <article class="card"><div class="card-header"><div class="card-number">05</div><div class="card-tag">&lt;meta&gt;</div></div><div class="card-body"><p class="card-description">Proporciona metadatos sobre el documento HTML como charset, viewport y descripción.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;meta name="description" content="Página de ejemplo"&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Usa <code>name="viewport"</code> para diseño responsivo.</div></div></article>
+
+      <!-- 6 -->
+      <article class="card"><div class="card-header"><div class="card-number">06</div><div class="card-tag">&lt;link&gt;</div></div><div class="card-body"><p class="card-description">Vincula recursos externos al documento, como hojas de estilo CSS o iconos.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;link rel="stylesheet" href="styles.css"&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Usa <code>rel="preload"</code> para recursos críticos.</div></div></article>
+
+      <!-- 7 -->
+      <article class="card"><div class="card-header"><div class="card-number">07</div><div class="card-tag">&lt;style&gt;</div></div><div class="card-body"><p class="card-description">Permite incluir reglas CSS directamente dentro del documento HTML.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;style&gt;
+  body { color: #333; }
+&lt;/style&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Preferiblemente usa archivos CSS externos para mejor mantenimiento.</div></div></article>
+
+      <!-- 8 -->
+      <article class="card"><div class="card-header"><div class="card-number">08</div><div class="card-tag">&lt;script&gt;</div></div><div class="card-body"><p class="card-description">Inserta o referencia código JavaScript en el documento.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;script src="app.js" defer&gt;&lt;/script&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Usa <code>defer</code> o <code>async</code> para no bloquear el renderizado.</div></div></article>
+
+      <!-- 9 -->
+      <article class="card"><div class="card-header"><div class="card-number">09</div><div class="card-tag">&lt;noscript&gt;</div></div><div class="card-body"><p class="card-description">Muestra contenido alternativo cuando JavaScript está deshabilitado en el navegador.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;noscript&gt;Activa JavaScript para ver esta página.&lt;/noscript&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Ofrece siempre una alternativa accesible sin JS.</div></div></article>
+
+      <!-- 10 -->
+      <article class="card"><div class="card-header"><div class="card-number">10</div><div class="card-tag">&lt;base&gt;</div></div><div class="card-body"><p class="card-description">Establece la URL base para todas las URLs relativas en el documento.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;base href="https://ejemplo.com/" target="_blank"&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Solo puede haber un <code>&lt;base&gt;</code> por documento.</div></div></article>
+
+      <!-- 11 -->
+      <article class="card"><div class="card-header"><div class="card-number">11</div><div class="card-tag">&lt;div&gt;</div></div><div class="card-body"><p class="card-description">Contenedor genérico de bloque sin significado semántico. Útil para agrupar elementos.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;div class="container"&gt;
+  &lt;p&gt;Contenido&lt;/p&gt;
+&lt;/div&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Prefiere etiquetas semánticas como <code>&lt;section&gt;</code> cuando sea posible.</div></div></article>
+
+      <!-- 12 -->
+      <article class="card"><div class="card-header"><div class="card-number">12</div><div class="card-tag">&lt;span&gt;</div></div><div class="card-body"><p class="card-description">Contenedor genérico en línea sin significado semántico. Ideal para estilizar fragmentos de texto.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;p&gt;Texto &lt;span class="resaltado"&gt;importante&lt;/span&gt;&lt;/p&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Usa <code>&lt;strong&gt;</code> o <code>&lt;em&gt;</code> si el texto tiene importancia semántica.</div></div></article>
+
+      <!-- 13 -->
+      <article class="card"><div class="card-header"><div class="card-number">13</div><div class="card-tag">&lt;h1&gt;</div></div><div class="card-body"><p class="card-description">Encabezado de nivel 1, el más importante de la página. Úsalo para el título principal.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;h1&gt;Título Principal&lt;/h1&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Solo un <code>&lt;h1&gt;</code> por página para un mejor SEO.</div></div></article>
+
+      <!-- 14 -->
+      <article class="card"><div class="card-header"><div class="card-number">14</div><div class="card-tag">&lt;h2&gt;–&lt;h6&gt;</div></div><div class="card-body"><p class="card-description">Encabezados de nivel 2 a 6. Representan subtítulos con jerarquía descendente.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;h2&gt;Sección&lt;/h2&gt;
+&lt;h3&gt;Sub-sección&lt;/h3&gt;</code></div><div class="card-tip"><strong>Tip:</strong> No saltes niveles; mantén la jerarquía lógica (h2 → h3 → h4).</div></div></article>
+
+      <!-- 15 -->
+      <article class="card"><div class="card-header"><div class="card-number">15</div><div class="card-tag">&lt;p&gt;</div></div><div class="card-body"><p class="card-description">Define un párrafo de texto. Agrega espacio automático arriba y abajo.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;p&gt;Este es un párrafo de texto.&lt;/p&gt;</code></div><div class="card-tip"><strong>Tip:</strong> No uses <code>&lt;br&gt;</code> para separar párrafos; usa múltiples <code>&lt;p&gt;</code>.</div></div></article>
+
+      <!-- 16 -->
+      <article class="card"><div class="card-header"><div class="card-number">16</div><div class="card-tag">&lt;a&gt;</div></div><div class="card-body"><p class="card-description">Crea un hipervínculo a otra página, archivo, correo electrónico o ubicación en la misma página.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;a href="https://ejemplo.com" target="_blank"&gt;Visitar&lt;/a&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Añade <code>rel="noopener noreferrer"</code> con <code>target="_blank"</code>.</div></div></article>
+
+      <!-- 17 -->
+      <article class="card"><div class="card-header"><div class="card-number">17</div><div class="card-tag">&lt;img&gt;</div></div><div class="card-body"><p class="card-description">Inserta una imagen en el documento. Es un elemento vacío (sin cierre).</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;img src="foto.jpg" alt="Descripción de la foto" width="300"&gt;</code></div><div class="card-tip"><strong>Tip:</strong> El atributo <code>alt</code> es obligatorio para accesibilidad.</div></div></article>
+
+      <!-- 18 -->
+      <article class="card"><div class="card-header"><div class="card-number">18</div><div class="card-tag">&lt;ul&gt;</div></div><div class="card-body"><p class="card-description">Crea una lista desordenada con viñetas (bullets).</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;ul&gt;
+  &lt;li&gt;Elemento 1&lt;/li&gt;
+  &lt;li&gt;Elemento 2&lt;/li&gt;
+&lt;/ul&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Solo <code>&lt;li&gt;</code> debe ser hijo directo de <code>&lt;ul&gt;</code>.</div></div></article>
+
+      <!-- 19 -->
+      <article class="card"><div class="card-header"><div class="card-number">19</div><div class="card-tag">&lt;ol&gt;</div></div><div class="card-body"><p class="card-description">Crea una lista ordenada numerada automáticamente.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;ol type="1" start="1"&gt;
+  &lt;li&gt;Primero&lt;/li&gt;
+  &lt;li&gt;Segundo&lt;/li&gt;
+&lt;/ol&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Usa el atributo <code>reversed</code> para cuenta regresiva.</div></div></article>
+
+      <!-- 20 -->
+      <article class="card"><div class="card-header"><div class="card-number">20</div><div class="card-tag">&lt;li&gt;</div></div><div class="card-body"><p class="card-description">Define un elemento de lista dentro de <code>&lt;ul&gt;</code>, <code>&lt;ol&gt;</code> o <code>&lt;menu&gt;</code>.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;li value="5"&gt;Elemento personalizado&lt;/li&gt;</code></div><div class="card-tip"><strong>Tip:</strong> En <code>&lt;ol&gt;</code>, puedes usar <code>value</code> para cambiar la numeración.</div></div></article>
+
+      <!-- 21 -->
+      <article class="card"><div class="card-header"><div class="card-number">21</div><div class="card-tag">&lt;dl&gt;</div></div><div class="card-body"><p class="card-description">Lista de definiciones que contiene pares de términos y sus descripciones.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;dl&gt;
+  &lt;dt&gt;HTML&lt;/dt&gt;
+  &lt;dd&gt;Lenguaje de marcado&lt;/dd&gt;
+&lt;/dl&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Ideal para glosarios, FAQs y metadatos clave-valor.</div></div></article>
+
+      <!-- 22 -->
+      <article class="card"><div class="card-header"><div class="card-number">22</div><div class="card-tag">&lt;dt&gt;</div></div><div class="card-body"><p class="card-description">Define un término dentro de una lista de definiciones <code>&lt;dl&gt;</code>.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;dt&gt;CSS&lt;/dt&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Puede haber múltiples <code>&lt;dt&gt;</code> para un mismo <code>&lt;dd&gt;</code>.</div></div></article>
+
+      <!-- 23 -->
+      <article class="card"><div class="card-header"><div class="card-number">23</div><div class="card-tag">&lt;dd&gt;</div></div><div class="card-body"><p class="card-description">Proporciona la descripción o definición de un término en <code>&lt;dl&gt;</code>.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;dd&gt;Hojas de estilo en cascada.&lt;/dd&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Un <code>&lt;dt&gt;</code> puede tener varias descripciones <code>&lt;dd&gt;</code>.</div></div></article>
+
+      <!-- 24 -->
+      <article class="card"><div class="card-header"><div class="card-number">24</div><div class="card-tag">&lt;table&gt;</div></div><div class="card-body"><p class="card-description">Crea una tabla HTML para datos tabulares (filas y columnas).</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;table&gt;
+  &lt;tr&gt;&lt;th&gt;Nombre&lt;/th&gt;&lt;/tr&gt;
+  &lt;tr&gt;&lt;td&gt;Ana&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;</code></div><div class="card-tip"><strong>Tip:</strong> No uses tablas para maquetación; utilízalas solo para datos tabulares.</div></div></article>
+
+      <!-- 25 -->
+      <article class="card"><div class="card-header"><div class="card-number">25</div><div class="card-tag">&lt;tr&gt;</div></div><div class="card-body"><p class="card-description">Define una fila dentro de una tabla.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;tr&gt;
+  &lt;td&gt;Celda 1&lt;/td&gt;
+  &lt;td&gt;Celda 2&lt;/td&gt;
+&lt;/tr&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Cada <code>&lt;tr&gt;</code> debe contener el mismo número de celdas para consistencia.</div></div></article>
+
+      <!-- 26 -->
+      <article class="card"><div class="card-header"><div class="card-number">26</div><div class="card-tag">&lt;td&gt;</div></div><div class="card-body"><p class="card-description">Define una celda de datos estándar dentro de una fila de tabla.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;td colspan="2"&gt;Celda amplia&lt;/td&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Usa <code>colspan</code> y <code>rowspan</code> para fusionar celdas.</div></div></article>
+
+      <!-- 27 -->
+      <article class="card"><div class="card-header"><div class="card-number">27</div><div class="card-tag">&lt;th&gt;</div></div><div class="card-body"><p class="card-description">Define una celda de encabezado de tabla. El texto se muestra en negrita y centrado por defecto.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;th scope="col"&gt;Nombre&lt;/th&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Usa el atributo <code>scope</code> para accesibilidad.</div></div></article>
+
+      <!-- 28 -->
+      <article class="card"><div class="card-header"><div class="card-number">28</div><div class="card-tag">&lt;thead&gt;</div></div><div class="card-body"><p class="card-description">Agrupa las filas de encabezado de una tabla.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;thead&gt;
+  &lt;tr&gt;&lt;th&gt;Col 1&lt;/th&gt;&lt;/tr&gt;
+&lt;/thead&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Mejora la semántica y permite al navegador repetir el encabezado al imprimir.</div></div></article>
+
+      <!-- 29 -->
+      <article class="card"><div class="card-header"><div class="card-number">29</div><div class="card-tag">&lt;tbody&gt;</div></div><div class="card-body"><p class="card-description">Agrupa las filas del cuerpo principal de una tabla.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;tbody&gt;
+  &lt;tr&gt;&lt;td&gt;Dato&lt;/td&gt;&lt;/tr&gt;
+&lt;/tbody&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Puedes tener múltiples <code>&lt;tbody&gt;</code> para seccionar datos.</div></div></article>
+
+      <!-- 30 -->
+      <article class="card"><div class="card-header"><div class="card-number">30</div><div class="card-tag">&lt;tfoot&gt;</div></div><div class="card-body"><p class="card-description">Agrupa las filas de pie de tabla, típicamente para totales o resúmenes.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;tfoot&gt;
+  &lt;tr&gt;&lt;td&gt;Total: 100&lt;/td&gt;&lt;/tr&gt;
+&lt;/tfoot&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Colócalo después de <code>&lt;thead&gt;</code> o después de <code>&lt;tbody&gt;</code>.</div></div></article>
+
+      <!-- 31 -->
+      <article class="card"><div class="card-header"><div class="card-number">31</div><div class="card-tag">&lt;caption&gt;</div></div><div class="card-body"><p class="card-description">Proporciona un título o leyenda para una tabla.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;table&gt;
+  &lt;caption&gt;Ventas 2024&lt;/caption&gt;
+  ...
+&lt;/table&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Debe ser el primer hijo de <code>&lt;table&gt;</code>.</div></div></article>
+
+      <!-- 32 -->
+      <article class="card"><div class="card-header"><div class="card-number">32</div><div class="card-tag">&lt;colgroup&gt;</div></div><div class="card-body"><p class="card-description">Agrupa columnas de una tabla para aplicar estilos a columnas completas.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;colgroup&gt;
+  &lt;col span="2" style="background:#eee"&gt;
+&lt;/colgroup&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Útil para estilizar columnas sin modificar cada celda.</div></div></article>
+
+      <!-- 33 -->
+      <article class="card"><div class="card-header"><div class="card-number">33</div><div class="card-tag">&lt;col&gt;</div></div><div class="card-body"><p class="card-description">Define propiedades para una o más columnas dentro de <code>&lt;colgroup&gt;</code>.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;col span="1" class="columna-destacada"&gt;</code></div><div class="card-tip"><strong>Tip:</strong> El atributo <code>span</code> permite aplicar estilos a varias columnas a la vez.</div></div></article>
+
+      <!-- 34 -->
+      <article class="card"><div class="card-header"><div class="card-number">34</div><div class="card-tag">&lt;form&gt;</div></div><div class="card-body"><p class="card-description">Crea un formulario interactivo para recoger datos del usuario.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;form action="/enviar" method="POST"&gt;
+  &lt;input type="text" name="nombre"&gt;
+  &lt;button type="submit"&gt;Enviar&lt;/button&gt;
+&lt;/form&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Siempre define <code>action</code> y <code>method</code>.</div></div></article>
+
+      <!-- 35 -->
+      <article class="card"><div class="card-header"><div class="card-number">35</div><div class="card-tag">&lt;input&gt;</div></div><div class="card-body"><p class="card-description">Crea un campo de entrada interactivo. Soporta muchos tipos: text, email, password, number, etc.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;input type="email" name="correo" placeholder="tu@email.com" required&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Siempre asocia un <code>&lt;label&gt;</code> para accesibilidad.</div></div></article>
+
+      <!-- 36 -->
+      <article class="card"><div class="card-header"><div class="card-number">36</div><div class="card-tag">&lt;label&gt;</div></div><div class="card-body"><p class="card-description">Asocia un texto descriptivo a un campo de formulario, mejorando la usabilidad y accesibilidad.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;label for="email"&gt;Correo:&lt;/label&gt;
+&lt;input id="email" type="email"&gt;</code></div><div class="card-tip"><strong>Tip:</strong> El atributo <code>for</code> debe coincidir con el <code>id</code> del input.</div></div></article>
+
+      <!-- 37 -->
+      <article class="card"><div class="card-header"><div class="card-number">37</div><div class="card-tag">&lt;textarea&gt;</div></div><div class="card-body"><p class="card-description">Crea un campo de texto multilínea para comentarios o mensajes largos.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;textarea name="mensaje" rows="4" cols="50"&gt;&lt;/textarea&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Usa <code>maxlength</code> para limitar caracteres y <code>placeholder</code> para guiar al usuario.</div></div></article>
+
+      <!-- 38 -->
+      <article class="card"><div class="card-header"><div class="card-number">38</div><div class="card-tag">&lt;button&gt;</div></div><div class="card-body"><p class="card-description">Crea un botón interactivo. Más flexible que <code>&lt;input type="submit"&gt;</code>.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;button type="submit"&gt;Enviar&lt;/button&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Siempre especifica <code>type</code> (submit, button, reset) para evitar comportamientos inesperados.</div></div></article>
+
+      <!-- 39 -->
+      <article class="card"><div class="card-header"><div class="card-number">39</div><div class="card-tag">&lt;select&gt;</div></div><div class="card-body"><p class="card-description">Crea una lista desplegable para seleccionar una o varias opciones.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;select name="pais"&gt;
+  &lt;option value="mx"&gt;México&lt;/option&gt;
+  &lt;option value="es"&gt;España&lt;/option&gt;
+&lt;/select&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Añade un <code>&lt;option&gt;</code> vacío como placeholder inicial.</div></div></article>
+
+      <!-- 40 -->
+      <article class="card"><div class="card-header"><div class="card-number">40</div><div class="card-tag">&lt;option&gt;</div></div><div class="card-body"><p class="card-description">Define una opción dentro de un <code>&lt;select&gt;</code>, <code>&lt;optgroup&gt;</code> o <code>&lt;datalist&gt;</code>.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;option value="rojo" selected&gt;Rojo&lt;/option&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Usa <code>selected</code> para preseleccionar una opción.</div></div></article>
+
+      <!-- 41 -->
+      <article class="card"><div class="card-header"><div class="card-number">41</div><div class="card-tag">&lt;optgroup&gt;</div></div><div class="card-body"><p class="card-description">Agrupa opciones dentro de un <code>&lt;select&gt;</code> bajo una etiqueta descriptiva.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;optgroup label="Frutas"&gt;
+  &lt;option&gt;Manzana&lt;/option&gt;
+&lt;/optgroup&gt;</code></div><div class="card-tip"><strong>Tip:</strong> No se puede seleccionar el grupo, solo sus opciones hijas.</div></div></article>
+
+      <!-- 42 -->
+      <article class="card"><div class="card-header"><div class="card-number">42</div><div class="card-tag">&lt;fieldset&gt;</div></div><div class="card-body"><p class="card-description">Agrupa campos relacionados dentro de un formulario y dibuja un recuadro alrededor.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;fieldset&gt;
+  &lt;legend&gt;Datos personales&lt;/legend&gt;
+  &lt;input type="text" name="nombre"&gt;
+&lt;/fieldset&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Usa <code>disabled</code> para deshabilitar todos los campos del grupo.</div></div></article>
+
+      <!-- 43 -->
+      <article class="card"><div class="card-header"><div class="card-number">43</div><div class="card-tag">&lt;legend&gt;</div></div><div class="card-body"><p class="card-description">Proporciona un título para un <code>&lt;fieldset&gt;</code>.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;legend&gt;Información de contacto&lt;/legend&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Debe ser el primer hijo directo de <code>&lt;fieldset&gt;</code>.</div></div></article>
+
+      <!-- 44 -->
+      <article class="card"><div class="card-header"><div class="card-number">44</div><div class="card-tag">&lt;datalist&gt;</div></div><div class="card-body"><p class="card-description">Proporciona una lista de opciones predefinidas para un <code>&lt;input&gt;</code>, con autocompletado.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;input list="colores"&gt;
+&lt;datalist id="colores"&gt;
+  &lt;option value="Azul"&gt;
+&lt;/datalist&gt;</code></div><div class="card-tip"><strong>Tip:</strong> El <code>id</code> del datalist debe coincidir con el <code>list</code> del input.</div></div></article>
+
+      <!-- 45 -->
+      <article class="card"><div class="card-header"><div class="card-number">45</div><div class="card-tag">&lt;output&gt;</div></div><div class="card-body"><p class="card-description">Representa el resultado de un cálculo o acción del usuario.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;output name="resultado" for="a b"&gt;0&lt;/output&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Usa el atributo <code>for</code> para enlazar los inputs que contribuyen al resultado.</div></div></article>
+
+      <!-- 46 -->
+      <article class="card"><div class="card-header"><div class="card-number">46</div><div class="card-tag">&lt;progress&gt;</div></div><div class="card-body"><p class="card-description">Muestra una barra de progreso que indica el avance de una tarea.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;progress value="70" max="100"&gt;70%&lt;/progress&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Sin el atributo <code>value</code>, muestra un estado indeterminado.</div></div></article>
+
+      <!-- 47 -->
+      <article class="card"><div class="card-header"><div class="card-number">47</div><div class="card-tag">&lt;meter&gt;</div></div><div class="card-body"><p class="card-description">Representa un valor escalar dentro de un rango conocido (ej: uso de disco).</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;meter value="0.7" min="0" max="1"&gt;70%&lt;/meter&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Usa <code>low</code>, <code>high</code> y <code>optimum</code> para rangos semánticos.</div></div></article>
+
+      <!-- 48 -->
+      <article class="card"><div class="card-header"><div class="card-number">48</div><div class="card-tag">&lt;header&gt;</div></div><div class="card-body"><p class="card-description">Elemento semántico que representa la cabecera de una sección o de la página.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;header&gt;
+  &lt;h1&gt;Mi Sitio&lt;/h1&gt;
+  &lt;nav&gt;...&lt;/nav&gt;
+&lt;/header&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Puede haber varios <code>&lt;header&gt;</code>, uno por sección si es necesario.</div></div></article>
+
+      <!-- 49 -->
+      <article class="card"><div class="card-header"><div class="card-number">49</div><div class="card-tag">&lt;footer&gt;</div></div><div class="card-body"><p class="card-description">Representa el pie de una sección o del documento. Suele contener copyright y enlaces.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;footer&gt;
+  &lt;p&gt;&amp;copy; 2024 Mi Empresa&lt;/p&gt;
+&lt;/footer&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Útil para incluir enlaces legales, redes sociales y datos de contacto.</div></div></article>
+
+      <!-- 50 -->
+      <article class="card"><div class="card-header"><div class="card-number">50</div><div class="card-tag">&lt;nav&gt;</div></div><div class="card-body"><p class="card-description">Define una sección de navegación con enlaces principales del sitio.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;nav&gt;
+  &lt;a href="/"&gt;Inicio&lt;/a&gt;
+  &lt;a href="/about"&gt;Acerca&lt;/a&gt;
+&lt;/nav&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Añade <code>aria-label</code> si hay varias secciones <code>&lt;nav&gt;</code>.</div></div></article>
+
+      <!-- 51 -->
+      <article class="card"><div class="card-header"><div class="card-number">51</div><div class="card-tag">&lt;main&gt;</div></div><div class="card-body"><p class="card-description">Representa el contenido principal y único del documento.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;main&gt;
+  &lt;h1&gt;Artículo principal&lt;/h1&gt;
+  &lt;p&gt;Contenido...&lt;/p&gt;
+&lt;/main&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Solo un <code>&lt;main&gt;</code> visible por página; no lo anides dentro de <code>&lt;article&gt;</code> o <code>&lt;aside&gt;</code>.</div></div></article>
+
+      <!-- 52 -->
+      <article class="card"><div class="card-header"><div class="card-number">52</div><div class="card-tag">&lt;section&gt;</div></div><div class="card-body"><p class="card-description">Define una sección temática del contenido, generalmente con su propio encabezado.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;section&gt;
+  &lt;h2&gt;Características&lt;/h2&gt;
+  &lt;p&gt;...&lt;/p&gt;
+&lt;/section&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Cada <code>&lt;section&gt;</code> debería tener un encabezado para ser semánticamente correcta.</div></div></article>
+
+      <!-- 53 -->
+      <article class="card"><div class="card-header"><div class="card-number">53</div><div class="card-tag">&lt;article&gt;</div></div><div class="card-body"><p class="card-description">Representa un contenido independiente y autocontenido como un post de blog o noticia.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;article&gt;
+  &lt;h2&gt;Título del artículo&lt;/h2&gt;
+  &lt;p&gt;Contenido...&lt;/p&gt;
+&lt;/article&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Debería tener sentido completo si se extrae del sitio.</div></div></article>
+
+      <!-- 54 -->
+      <article class="card"><div class="card-header"><div class="card-number">54</div><div class="card-tag">&lt;aside&gt;</div></div><div class="card-body"><p class="card-description">Contenido indirectamente relacionado con el contenido principal (barras laterales, widgets).</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;aside&gt;
+  &lt;h3&gt;Artículos relacionados&lt;/h3&gt;
+  &lt;ul&gt;...&lt;/ul&gt;
+&lt;/aside&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Ideal para publicidad, enlaces relacionados o información complementaria.</div></div></article>
+
+      <!-- 55 -->
+      <article class="card"><div class="card-header"><div class="card-number">55</div><div class="card-tag">&lt;details&gt;</div></div><div class="card-body"><p class="card-description">Crea un widget desplegable que muestra u oculta información adicional sin JavaScript.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;details&gt;
+  &lt;summary&gt;Ver más&lt;/summary&gt;
+  &lt;p&gt;Contenido oculto.&lt;/p&gt;
+&lt;/details&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Usa el atributo <code>open</code> para que aparezca expandido por defecto.</div></div></article>
+
+      <!-- 56 -->
+      <article class="card"><div class="card-header"><div class="card-number">56</div><div class="card-tag">&lt;summary&gt;</div></div><div class="card-body"><p class="card-description">Define el encabezado visible y clicable de un elemento <code>&lt;details&gt;</code>.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;summary&gt;Haz clic para expandir&lt;/summary&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Debe ser el primer hijo de <code>&lt;details&gt;</code>.</div></div></article>
+
+      <!-- 57 -->
+      <article class="card"><div class="card-header"><div class="card-number">57</div><div class="card-tag">&lt;dialog&gt;</div></div><div class="card-body"><p class="card-description">Representa un cuadro de diálogo o ventana modal nativa del navegador.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;dialog open&gt;
+  &lt;p&gt;¡Bienvenido!&lt;/p&gt;
+  &lt;button&gt;Cerrar&lt;/button&gt;
+&lt;/dialog&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Usa el atributo <code>open</code> o los métodos JS <code>.showModal()</code> y <code>.close()</code>.</div></div></article>
+
+      <!-- 58 -->
+      <article class="card"><div class="card-header"><div class="card-number">58</div><div class="card-tag">&lt;figure&gt;</div></div><div class="card-body"><p class="card-description">Agrupa contenido autocontenido como imágenes, diagramas o fragmentos de código con su leyenda.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;figure&gt;
+  &lt;img src="grafico.png" alt="Gráfico"&gt;
+  &lt;figcaption&gt;Fig. 1 - Ventas&lt;/figcaption&gt;
+&lt;/figure&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Usualmente se combina con <code>&lt;figcaption&gt;</code> para describir el contenido.</div></div></article>
+
+      <!-- 59 -->
+      <article class="card"><div class="card-header"><div class="card-number">59</div><div class="card-tag">&lt;figcaption&gt;</div></div><div class="card-body"><p class="card-description">Proporciona un título o leyenda para un elemento <code>&lt;figure&gt;</code>.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;figcaption&gt;Figura 1: Diagrama de flujo&lt;/figcaption&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Puede ir como primer o último hijo de <code>&lt;figure&gt;</code>.</div></div></article>
+
+      <!-- 60 -->
+      <article class="card"><div class="card-header"><div class="card-number">60</div><div class="card-tag">&lt;blockquote&gt;</div></div><div class="card-body"><p class="card-description">Indica una cita larga tomada de otra fuente. Se muestra con sangría por defecto.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;blockquote cite="https://fuente.com"&gt;
+  &lt;p&gt;La imaginación es más importante que el conocimiento.&lt;/p&gt;
+&lt;/blockquote&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Usa el atributo <code>cite</code> para indicar la fuente original.</div></div></article>
+
+      <!-- 61 -->
+      <article class="card"><div class="card-header"><div class="card-number">61</div><div class="card-tag">&lt;q&gt;</div></div><div class="card-body"><p class="card-description">Define una cita corta en línea. El navegador agrega comillas automáticamente.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;p&gt;Einstein dijo: &lt;q&gt;E=mc²&lt;/q&gt;&lt;/p&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Usa <code>&lt;blockquote&gt;</code> para citas largas de bloque.</div></div></article>
+
+      <!-- 62 -->
+      <article class="card"><div class="card-header"><div class="card-number">62</div><div class="card-tag">&lt;cite&gt;</div></div><div class="card-body"><p class="card-description">Indica el título de una obra creativa (libro, película, canción).</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;p&gt;Mi libro favorito es &lt;cite&gt;Cien Años de Soledad&lt;/cite&gt;.&lt;/p&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Se renderiza en cursiva por defecto. No lo uses para nombres de personas.</div></div></article>
+
+      <!-- 63 -->
+      <article class="card"><div class="card-header"><div class="card-number">63</div><div class="card-tag">&lt;abbr&gt;</div></div><div class="card-body"><p class="card-description">Marca una abreviatura o acrónimo y muestra su significado al pasar el cursor.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;abbr title="HyperText Markup Language"&gt;HTML&lt;/abbr&gt;</code></div><div class="card-tip"><strong>Tip:</strong> El atributo <code>title</code> es esencial para mostrar el significado completo.</div></div></article>
+
+      <!-- 64 -->
+      <article class="card"><div class="card-header"><div class="card-number">64</div><div class="card-tag">&lt;address&gt;</div></div><div class="card-body"><p class="card-description">Proporciona información de contacto del autor o propietario del documento/artículo.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;address&gt;
+  Contacto: &lt;a href="mailto:info@ejemplo.com"&gt;info@ejemplo.com&lt;/a&gt;
+&lt;/address&gt;</code></div><div class="card-tip"><strong>Tip:</strong> No lo uses para direcciones postales genéricas, solo para información de contacto contextual.</div></div></article>
+
+      <!-- 65 -->
+      <article class="card"><div class="card-header"><div class="card-number">65</div><div class="card-tag">&lt;time&gt;</div></div><div class="card-body"><p class="card-description">Representa una fecha, hora o duración en un formato legible por máquinas.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;time datetime="2024-12-25"&gt;25 de diciembre&lt;/time&gt;</code></div><div class="card-tip"><strong>Tip:</strong> El atributo <code>datetime</code> debe seguir el formato ISO 8601.</div></div></article>
+
+      <!-- 66 -->
+      <article class="card"><div class="card-header"><div class="card-number">66</div><div class="card-tag">&lt;code&gt;</div></div><div class="card-body"><p class="card-description">Indica un fragmento de código de computadora en línea.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;p&gt;La función &lt;code&gt;console.log()&lt;/code&gt; imprime en consola.&lt;/p&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Combínalo con <code>&lt;pre&gt;</code> para bloques de código con formato preservado.</div></div></article>
+
+      <!-- 67 -->
+      <article class="card"><div class="card-header"><div class="card-number">67</div><div class="card-tag">&lt;pre&gt;</div></div><div class="card-body"><p class="card-description">Muestra texto preformateado, conservando espacios en blanco y saltos de línea.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;pre&gt;
+  Línea 1
+  Línea 2
+    Indentado
+&lt;/pre&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Ideal para código fuente; combínalo con <code>&lt;code&gt;</code>.</div></div></article>
+
+      <!-- 68 -->
+      <article class="card"><div class="card-header"><div class="card-number">68</div><div class="card-tag">&lt;kbd&gt;</div></div><div class="card-body"><p class="card-description">Representa la entrada de teclado del usuario.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;p&gt;Presiona &lt;kbd&gt;Ctrl&lt;/kbd&gt; + &lt;kbd&gt;S&lt;/kbd&gt; para guardar.&lt;/p&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Estilízalo diferente al texto normal para que sea fácilmente reconocible.</div></div></article>
+
+
+      <!-- 69 -->
+      <article class="card"><div class="card-header"><div class="card-number">69</div><div class="card-tag">&lt;samp&gt;</div></div><div class="card-body"><p class="card-description">Representa la salida de un programa de computadora o sistema.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;samp&gt;Error 404: Página no encontrada&lt;/samp&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Combínalo con <code>&lt;pre&gt;</code> para salidas multilínea.</div></div></article>
+
+      <!-- 70 -->
+      <article class="card"><div class="card-header"><div class="card-number">70</div><div class="card-tag">&lt;var&gt;</div></div><div class="card-body"><p class="card-description">Indica una variable en una expresión matemática o contexto de programación.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;p&gt;La variable &lt;var&gt;x&lt;/var&gt; = 10&lt;/p&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Se muestra en cursiva por defecto.</div></div></article>
+
+      <!-- 71 -->
+      <article class="card"><div class="card-header"><div class="card-number">71</div><div class="card-tag">&lt;strong&gt;</div></div><div class="card-body"><p class="card-description">Indica que el texto tiene gran importancia semántica. Se muestra en negrita.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;p&gt;&lt;strong&gt;Advertencia:&lt;/strong&gt; No borrar este archivo.&lt;/p&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Usa <code>&lt;strong&gt;</code> para importancia, no <code>&lt;b&gt;</code> que es solo visual.</div></div></article>
+
+      <!-- 72 -->
+      <article class="card"><div class="card-header"><div class="card-number">72</div><div class="card-tag">&lt;em&gt;</div></div><div class="card-body"><p class="card-description">Da énfasis semántico al texto. Se muestra en cursiva por defecto.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;p&gt;Esto es &lt;em&gt;realmente&lt;/em&gt; importante.&lt;/p&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Usa <code>&lt;em&gt;</code> para énfasis, no <code>&lt;i&gt;</code> que es solo visual.</div></div></article>
+
+      <!-- 73 -->
+      <article class="card"><div class="card-header"><div class="card-number">73</div><div class="card-tag">&lt;b&gt;</div></div><div class="card-body"><p class="card-description">Pone texto en negrita sin importancia semántica adicional (uso estilístico).</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;p&gt;Palabra &lt;b&gt;destacada&lt;/b&gt; visualmente.&lt;/p&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Prefiere <code>&lt;strong&gt;</code> si el texto es semánticamente importante.</div></div></article>
+
+      <!-- 74 -->
+      <article class="card"><div class="card-header"><div class="card-number">74</div><div class="card-tag">&lt;i&gt;</div></div><div class="card-body"><p class="card-description">Muestra texto en cursiva sin énfasis semántico (términos técnicos, extranjerismos).</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;p&gt;La palabra &lt;i&gt;software&lt;/i&gt; es un anglicismo.&lt;/p&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Usa <code>&lt;em&gt;</code> si quieres dar énfasis semántico real.</div></div></article>
+
+      <!-- 75 -->
+      <article class="card"><div class="card-header"><div class="card-number">75</div><div class="card-tag">&lt;u&gt;</div></div><div class="card-body"><p class="card-description">Subraya texto. Usado para anotar texto con errores ortográficos o nombres propios en chino.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;p&gt;Esto tiene un &lt;u&gt;herror&lt;/u&gt; ortográfico.&lt;/p&gt;</code></div><div class="card-tip"><strong>Tip:</strong> No lo uses para enlaces; el subrayado se reserva convencionalmente para hipervínculos.</div></div></article>
+
+      <!-- 76 -->
+      <article class="card"><div class="card-header"><div class="card-number">76</div><div class="card-tag">&lt;s&gt;</div></div><div class="card-body"><p class="card-description">Muestra texto tachado, indicando que ya no es relevante o preciso.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;p&gt;Precio: &lt;s&gt;$50&lt;/s&gt; $30&lt;/p&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Usa <code>&lt;del&gt;</code> si el contenido fue eliminado de un documento.</div></div></article>
+
+      <!-- 77 -->
+      <article class="card"><div class="card-header"><div class="card-number">77</div><div class="card-tag">&lt;small&gt;</div></div><div class="card-body"><p class="card-description">Reduce el tamaño del texto. Usado para comentarios laterales, letras pequeñas o disclaimers.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;small&gt;© 2024 Todos los derechos reservados.&lt;/small&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Ideal para copyright, avisos legales y notas al pie.</div></div></article>
+
+      <!-- 78 -->
+      <article class="card"><div class="card-header"><div class="card-number">78</div><div class="card-tag">&lt;mark&gt;</div></div><div class="card-body"><p class="card-description">Resalta texto como si fuera un marcador fluorescente, indicando relevancia contextual.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;p&gt;Resultado: &lt;mark&gt;coincidencia encontrada&lt;/mark&gt;&lt;/p&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Perfecto para resaltar resultados de búsqueda.</div></div></article>
+
+      <!-- 79 -->
+      <article class="card"><div class="card-header"><div class="card-number">79</div><div class="card-tag">&lt;del&gt;</div></div><div class="card-body"><p class="card-description">Indica texto que ha sido eliminado del documento. Se muestra tachado.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;p&gt;&lt;del&gt;Texto antiguo&lt;/del&gt; &lt;ins&gt;Texto nuevo&lt;/ins&gt;&lt;/p&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Usa <code>datetime</code> para indicar cuándo se hizo la eliminación.</div></div></article>
+
+      <!-- 80 -->
+      <article class="card"><div class="card-header"><div class="card-number">80</div><div class="card-tag">&lt;ins&gt;</div></div><div class="card-body"><p class="card-description">Indica texto que ha sido insertado/agregado al documento. Se muestra subrayado.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;ins datetime="2024-01-15"&gt;Nuevo párrafo añadido.&lt;/ins&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Combínalo con <code>&lt;del&gt;</code> para mostrar revisiones de documentos.</div></div></article>
+
+      <!-- 81 -->
+      <article class="card"><div class="card-header"><div class="card-number">81</div><div class="card-tag">&lt;sub&gt;</div></div><div class="card-body"><p class="card-description">Muestra texto como subíndice (más pequeño y debajo de la línea base).</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;p&gt;H&lt;sub&gt;2&lt;/sub&gt;O es agua.&lt;/p&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Ideal para fórmulas químicas y notación matemática.</div></div></article>
+
+      <!-- 82 -->
+      <article class="card"><div class="card-header"><div class="card-number">82</div><div class="card-tag">&lt;sup&gt;</div></div><div class="card-body"><p class="card-description">Muestra texto como superíndice (más pequeño y encima de la línea base).</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;p&gt;E = mc&lt;sup&gt;2&lt;/sup&gt;&lt;/p&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Usado para exponentes, notas al pie y marcas registradas (TM).</div></div></article>
+
+      <!-- 83 -->
+      <article class="card"><div class="card-header"><div class="card-number">83</div><div class="card-tag">&lt;br&gt;</div></div><div class="card-body"><p class="card-description">Inserta un salto de línea. Es un elemento vacío sin etiqueta de cierre.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;p&gt;Línea 1&lt;br&gt;Línea 2&lt;/p&gt;</code></div><div class="card-tip"><strong>Tip:</strong> No lo uses para crear espacio entre bloques; usa márgenes CSS en su lugar.</div></div></article>
+
+      <!-- 84 -->
+      <article class="card"><div class="card-header"><div class="card-number">84</div><div class="card-tag">&lt;hr&gt;</div></div><div class="card-body"><p class="card-description">Crea una línea horizontal que indica un cambio temático en el contenido.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;p&gt;Sección 1&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;Sección 2&lt;/p&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Es semántico; indica una separación temática, no solo visual.</div></div></article>
+
+      <!-- 85 -->
+      <article class="card"><div class="card-header"><div class="card-number">85</div><div class="card-tag">&lt;wbr&gt;</div></div><div class="card-body"><p class="card-description">Sugerencia de oportunidad de salto de línea para el navegador en textos largos.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;p&gt;super&lt;wbr&gt;cali&lt;wbr&gt;fragilístico&lt;/p&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Útil para URLs largas o palabras compuestas que podrían desbordar.</div></div></article>
+
+      <!-- 86 -->
+      <article class="card"><div class="card-header"><div class="card-number">86</div><div class="card-tag">&lt;audio&gt;</div></div><div class="card-body"><p class="card-description">Incrusta contenido de audio con controles de reproducción nativos del navegador.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;audio controls&gt;
+  &lt;source src="cancion.mp3" type="audio/mpeg"&gt;
+  Tu navegador no soporta audio.
+&lt;/audio&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Incluye múltiples <code>&lt;source&gt;</code> para compatibilidad entre navegadores.</div></div></article>
+
+      <!-- 87 -->
+      <article class="card"><div class="card-header"><div class="card-number">87</div><div class="card-tag">&lt;video&gt;</div></div><div class="card-body"><p class="card-description">Incrusta contenido de video con controles de reproducción nativos.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;video controls width="640"&gt;
+  &lt;source src="video.mp4" type="video/mp4"&gt;
+&lt;/video&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Usa <code>poster</code> para mostrar una imagen antes de reproducir.</div></div></article>
+
+      <!-- 88 -->
+      <article class="card"><div class="card-header"><div class="card-number">88</div><div class="card-tag">&lt;source&gt;</div></div><div class="card-body"><p class="card-description">Especifica múltiples recursos multimedia para <code>&lt;audio&gt;</code>, <code>&lt;video&gt;</code> o <code>&lt;picture&gt;</code>.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;source src="video.webm" type="video/webm"&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Coloca el formato más eficiente primero; el navegador usa el primero que soporta.</div></div></article>
+
+      <!-- 89 -->
+      <article class="card"><div class="card-header"><div class="card-number">89</div><div class="card-tag">&lt;track&gt;</div></div><div class="card-body"><p class="card-description">Proporciona subtítulos, descripciones o capítulos para elementos <code>&lt;video&gt;</code> y <code>&lt;audio&gt;</code>.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;track src="subs.vtt" kind="subtitles" srclang="es" label="Español"&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Usa formato WebVTT (.vtt) para los archivos de subtítulos.</div></div></article>
+
+      <!-- 90 -->
+      <article class="card"><div class="card-header"><div class="card-number">90</div><div class="card-tag">&lt;picture&gt;</div></div><div class="card-body"><p class="card-description">Contenedor para múltiples fuentes de imagen que permite art direction responsivo.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;picture&gt;
+  &lt;source media="(min-width:800px)" srcset="grande.jpg"&gt;
+  &lt;img src="pequeña.jpg" alt="Foto"&gt;
+&lt;/picture&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Siempre incluye un <code>&lt;img&gt;</code> como fallback.</div></div></article>
+
+      <!-- 91 -->
+      <article class="card"><div class="card-header"><div class="card-number">91</div><div class="card-tag">&lt;canvas&gt;</div></div><div class="card-body"><p class="card-description">Proporciona un lienzo de dibujo para gráficos 2D/3D mediante JavaScript (API Canvas).</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;canvas id="miCanvas" width="400" height="300"&gt;
+  Tu navegador no soporta canvas.
+&lt;/canvas&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Incluye contenido de respaldo dentro de la etiqueta para navegadores antiguos.</div></div></article>
+
+      <!-- 92 -->
+      <article class="card"><div class="card-header"><div class="card-number">92</div><div class="card-tag">&lt;svg&gt;</div></div><div class="card-body"><p class="card-description">Contenedor para gráficos vectoriales escalables (SVG) directamente en HTML.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;svg width="100" height="100"&gt;
+  &lt;circle cx="50" cy="50" r="40" fill="blue"&gt;&lt;/circle&gt;
+&lt;/svg&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Los SVG en línea se pueden estilizar con CSS y animar.</div></div></article>
+
+      <!-- 93 -->
+      <article class="card"><div class="card-header"><div class="card-number">93</div><div class="card-tag">&lt;iframe&gt;</div></div><div class="card-body"><p class="card-description">Incrusta otro documento HTML dentro de la página actual (marcos en línea).</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;iframe src="https://ejemplo.com" width="600" height="400" title="Sitio externo"&gt;&lt;/iframe&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Usa <code>sandbox</code> para restringir acciones del contenido incrustado por seguridad.</div></div></article>
+
+      <!-- 94 -->
+      <article class="card"><div class="card-header"><div class="card-number">94</div><div class="card-tag">&lt;embed&gt;</div></div><div class="card-body"><p class="card-description">Incrusta contenido externo como plugins, PDF o multimedia.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;embed src="documento.pdf" type="application/pdf" width="500" height="400"&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Preferir <code>&lt;iframe&gt;</code> o <code>&lt;object&gt;</code> para más control.</div></div></article>
+
+      <!-- 95 -->
+      <article class="card"><div class="card-header"><div class="card-number">95</div><div class="card-tag">&lt;object&gt;</div></div><div class="card-body"><p class="card-description">Incrusta un recurso externo genérico: imágenes, videos, PDF u otros documentos.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;object data="archivo.pdf" type="application/pdf" width="500" height="400"&gt;
+  &lt;p&gt;Tu navegador no puede mostrar PDF.&lt;/p&gt;
+&lt;/object&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Incluye contenido de respaldo dentro de la etiqueta.</div></div></article>
+
+      <!-- 96 -->
+      <article class="card"><div class="card-header"><div class="card-number">96</div><div class="card-tag">&lt;param&gt;</div></div><div class="card-body"><p class="card-description">Define parámetros para un elemento <code>&lt;object&gt;</code>.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;object data="pelicula.swf"&gt;
+  &lt;param name="autoplay" value="true"&gt;
+&lt;/object&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Menos usado actualmente debido a la desaparición de Flash y plugins.</div></div></article>
+
+      <!-- 97 -->
+      <article class="card"><div class="card-header"><div class="card-number">97</div><div class="card-tag">&lt;map&gt;</div></div><div class="card-body"><p class="card-description">Define un mapa de imagen con áreas clicables sobre una imagen.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;map name="mapa"&gt;
+  &lt;area shape="rect" coords="0,0,100,100" href="/seccion1" alt="Sección 1"&gt;
+&lt;/map&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Usa con <code>&lt;img usemap="#mapa"&gt;</code> para activar el mapa de imagen.</div></div></article>
+
+      <!-- 98 -->
+      <article class="card"><div class="card-header"><div class="card-number">98</div><div class="card-tag">&lt;area&gt;</div></div><div class="card-body"><p class="card-description">Define un área clicable dentro de un mapa de imagen <code>&lt;map&gt;</code>.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;area shape="circle" coords="150,150,50" href="/centro" alt="Centro"&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Usa <code>shape</code> (rect, circle, poly) para definir la forma del área.</div></div></article>
+
+      <!-- 99 -->
+      <article class="card"><div class="card-header"><div class="card-number">99</div><div class="card-tag">&lt;template&gt;</div></div><div class="card-body"><p class="card-description">Contiene contenido HTML que no se renderiza al cargar la página, reservado para uso con JavaScript.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;template id="plantilla"&gt;
+  &lt;div class="card"&gt;
+    &lt;h3&gt;&lt;/h3&gt;&lt;p&gt;&lt;/p&gt;
+  &lt;/div&gt;
+&lt;/template&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Ideal para clonar fragmentos de HTML dinámicamente con JS.</div></div></article>
+
+      <!-- 100 -->
+      <article class="card"><div class="card-header"><div class="card-number">100</div><div class="card-tag">&lt;slot&gt;</div></div><div class="card-body"><p class="card-description">Placeholder dentro de un Web Component donde se inserta contenido del usuario.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;slot name="titulo"&gt;Título por defecto&lt;/slot&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Usado con Shadow DOM y Custom Elements para crear componentes reutilizables.</div></div></article>
+
+      <!-- 101 -->
+      <article class="card"><div class="card-header"><div class="card-number">101</div><div class="card-tag">&lt;data&gt;</div></div><div class="card-body"><p class="card-description">Asocia un valor legible por máquinas a un contenido legible por humanos.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;data value="398"&gt;Mini PC&lt;/data&gt;</code></div><div class="card-tip"><strong>Tip:</strong> El atributo <code>value</code> provee el dato procesable por scripts o microformatos.</div></div></article>
+
+      <!-- 102 -->
+      <article class="card"><div class="card-header"><div class="card-number">102</div><div class="card-tag">&lt;ruby&gt; / &lt;rt&gt; / &lt;rp&gt;</div></div><div class="card-body"><p class="card-description">Anotaciones Ruby para mostrar pronunciación de caracteres asiáticos. <code>&lt;rt&gt;</code> contiene la anotación y <code>&lt;rp&gt;</code> el fallback.</p><div class="code-block"><span class="code-label">Ejemplo</span><code>&lt;ruby&gt;
+  漢 &lt;rp&gt;(&lt;/rp&gt;&lt;rt&gt;かん&lt;/rt&gt;&lt;rp&gt;)&lt;/rp&gt;
+&lt;/ruby&gt;</code></div><div class="card-tip"><strong>Tip:</strong> Esencial para sitios web multilingües con caracteres CJK (chino, japonés, coreano).</div></div></article>
+
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <p>Diccionario HTML — 102 Etiquetas | Referencia completa de HTML5</p>
+  </footer>
+
+  <!-- BACK TO TOP -->
+  <a href="#top" class="back-to-top" aria-label="Volver arriba">↑</a>
+
+</body>
+</html>
